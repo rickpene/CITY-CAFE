@@ -505,11 +505,16 @@ header.navbar-hidden {
     opacity: 0;
     pointer-events: none;
 }
+/* TORREFAÇÃO */
+
 .torrefacao {
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    margin-bottom: 80px;
+    width: 100%;
+    margin: 0 auto 80px;
+    padding: 0;
     overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .torrefacao img {
@@ -517,5 +522,16 @@ header.navbar-hidden {
     width: 100%;
     height: 550px;
     object-fit: cover;
-    object-position: center;
+    object-position: center center;
+}
+@media (max-width: 768px) {
+    .torrefacao img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+    .torrefacao img {
+        height: 250px;
+    }
 }
