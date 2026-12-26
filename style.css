@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -6,6 +7,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 120px;
 }
 
 body {
@@ -21,8 +23,10 @@ body {
     padding: 0 20px;
 }
 
+/* HEADER */
+
 header {
-    padding: 40px 0;
+    padding: 30px 0;
     border-bottom: 1px solid #eee;
     position: sticky;
     top: 0;
@@ -36,6 +40,17 @@ header {
     align-items: center;
 }
 
+.n3 {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.Logo_cafee {
+    height: 65px;
+    width: auto;
+}
+
 .n4 {
     font-size: 1.5rem;
     font-weight: 900;
@@ -45,22 +60,24 @@ header {
 .n5 ul {
     list-style: none;
     display: flex;
-    gap: 30px;
+    gap: 25px;
 }
 
 .n5 ul li a {
     text-decoration: none;
     color: #000;
     font-weight: 600;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 1px;
     transition: color 0.3s;
 }
 
 .n5 ul li a:hover {
-    color: #666;
+    color: #999;
 }
+
+/* APRESENTAÇÃO */
 
 .n6 {
     padding: 60px 0 40px;
@@ -77,6 +94,8 @@ header {
     color: #666;
     font-size: 1.1rem;
 }
+
+/* MENU DE CAFÉS */
 
 .n7 {
     display: grid;
@@ -158,47 +177,37 @@ header {
     font-weight: 600;
 }
 
-.n21 {
-    padding: 80px 0;
-    border-top: 1px solid #eee;
+/* TORREFAÇÃO */
+
+.torrefacao {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-bottom: 80px;
+    overflow: hidden;
+    scroll-margin-top: 120px;
 }
 
-.n21 h2 {
-    font-size: 2rem;
-    font-weight: 800;
-    margin-bottom: 30px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
-
-.n21 p {
-    font-size: 1.1rem;
-    color: #444;
-    max-width: 800px;
-}
-
-.n22 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-}
-
-.n24 ul {
-    list-style: none;
-}
-
-.n24 ul li {
-    margin-bottom: 15px;
-    font-size: 1rem;
-}
-
-.n24 ul li strong {
+.torrefacao-link {
     display: block;
-    text-transform: uppercase;
-    font-size: 0.8rem;
-    letter-spacing: 1px;
-    color: #999;
+    width: 100%;
+    cursor: zoom-in;
+    overflow: hidden;
 }
+
+.torrefacao-link img {
+    display: block;
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+.torrefacao-link:hover img {
+    transform: scale(1.02);
+}
+
+/* MODAIS DOS CAFÉS */
 
 .n17 {
     position: fixed;
@@ -206,7 +215,7 @@ header {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0,0,0,0.8);
+    background: rgba(0, 0, 0, 0.85);
     display: none;
     align-items: center;
     justify-content: center;
@@ -256,6 +265,90 @@ header {
     font-size: 1rem;
 }
 
+/* MODAL DA TORREFAÇÃO */
+
+.modal-torrefacao {
+    position: relative;
+    width: 95%;
+    max-width: 1400px;
+    max-height: 95vh;
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-torrefacao img {
+    display: block;
+    width: 100%;
+    max-height: calc(95vh - 30px);
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.modal-torrefacao .n19 {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+/* QUEM SOMOS E CONTATOS */
+
+.n21 {
+    padding: 80px 0;
+    border-top: 1px solid #eee;
+    scroll-margin-top: 120px;
+}
+
+.n21 h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.n21 p {
+    font-size: 1.1rem;
+    color: #444;
+    max-width: 800px;
+}
+
+.n22 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.n24 ul {
+    list-style: none;
+}
+
+.n24 ul li {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.n24 ul li strong {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: #999;
+}
+
+/* RODAPÉ */
+
 .n25 {
     background-color: #000;
     color: #fff;
@@ -276,7 +369,7 @@ header {
 
 .n27 p {
     font-size: 0.8rem;
-    color: #666;
+    color: #999;
 }
 
 .n29 {
@@ -297,16 +390,29 @@ header {
     color: #999;
 }
 
+/* TABLETS */
+
 @media (max-width: 768px) {
+
+    header {
+        padding: 20px 0;
+    }
+
     .n2 {
         flex-direction: column;
-        gap: 20px;
-    }
-    
-    .n5 ul {
         gap: 15px;
     }
-    
+
+    .n5 ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .n5 ul li a {
+        font-size: 0.75rem;
+    }
+
     .n22 {
         grid-template-columns: 1fr;
     }
@@ -316,31 +422,100 @@ header {
         gap: 20px;
         text-align: center;
     }
+
+    .n29 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .torrefacao-link img {
+        height: 350px;
+    }
+
+    .modal-torrefacao {
+        width: 100%;
+        padding: 8px;
+    }
 }
 
+/* CELULARES */
+
 @media (max-width: 600px) {
+
     .n6 h2 {
         font-size: 2rem;
     }
-    
+
+    .n6 p {
+        font-size: 0.95rem;
+    }
+
     .n9 {
         flex-direction: column;
         align-items: center;
         text-align: center;
     }
-    
+
     .n12 {
         flex-direction: column;
         align-items: center;
         gap: 5px;
     }
+
+    .n10 {
+        width: 120px;
+        height: 120px;
+    }
+
+    .torrefacao-link img {
+        height: 250px;
+    }
+
+    .n21 {
+        padding: 50px 0;
+    }
+
+    .n21 h2 {
+        font-size: 1.6rem;
+    }
+
+    .n21 p {
+        font-size: 1rem;
+    }
+
+    .modal-torrefacao {
+        max-height: 90vh;
+    }
+
+    .modal-torrefacao img {
+        max-height: calc(90vh - 16px);
+    }
+
+    .n29 {
+        gap: 12px;
+    }
 }
-.n3 {
-    display: flex;
-    align-items: center;
-    gap: 0px; 
+
+header {
+    transition: transform 1.5s ease-in-out, opacity 1.5s ease-in-out;
 }
-.Logo_cafee {
-    height: 65px;
-    width: auto;
+
+header.navbar-hidden {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+}
+.torrefacao {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-bottom: 80px;
+    overflow: hidden;
+}
+
+.torrefacao img {
+    display: block;
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    object-position: center;
 }

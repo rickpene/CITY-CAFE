@@ -1,23 +1,26 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CITY CAFE</title>
-    <link rel="icon" href="logo/Captura de Tela 2026-04-07 às 20.03.18.png">
+    <link rel="icon" href="logo/Captura de Tela 2026-04-07 às 20.03.18.png" type="image/png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
         <div class="n1 n2">
             <div class="n3">
-            <img src="logo/Captura de Tela 2026-04-07 às 20.03.18.png" class="Logo_cafee">
-            <h1 class="n4">CITY CAFE</h1>
-        </div>
-            
+                <img src="logo/Captura de Tela 2026-04-07 às 20.03.18.png" class="Logo_cafee" alt="Logo CITY CAFE">
+                <h1 class="n4">CITY CAFE</h1>
+            </div>
+
             <nav class="n5">
                 <ul>
                     <li><a href="#menu">Menu</a></li>
+                    <li><a href="#torrefacao">Torrefação</a></li>
                     <li><a href="#quem-somos">Quem Somos</a></li>
                     <li><a href="#contatos">Contatos</a></li>
                 </ul>
@@ -25,17 +28,37 @@
         </div>
     </header>
 
+    <script>
+    let ultimaPosicao = 0;
+    const navbar = document.querySelector("header");
+
+    window.addEventListener("scroll", function () {
+        let posicaoAtual = window.scrollY;
+
+        if (posicaoAtual > ultimaPosicao && posicaoAtual > 100) {
+            navbar.classList.add("navbar-hidden");
+        } else {
+            navbar.classList.remove("navbar-hidden");
+        }
+
+        ultimaPosicao = posicaoAtual;
+    });
+</script>
+
     <main class="n1">
+
         <section class="n6">
             <h2>Pureza em cada grão.</h2>
             <p>Selecione seu método ou bebida favorita para descobrir sua história e segredos.</p>
         </section>
 
         <div id="menu" class="n7">
+
+            <!-- ESPRESSO -->
             <div class="n8" id="item-espresso">
                 <a href="#modal-espresso" class="n9">
                     <div class="n10">
-                        <img src="img/espresso.jpg" alt="Espresso">
+                        <img src="img/Espresso.jpg" alt="Espresso">
                     </div>
                     <div class="n11">
                         <div class="n12">
@@ -47,9 +70,10 @@
                         <div class="n16">★★★★★ 5.0</div>
                     </div>
                 </a>
+
                 <div id="modal-espresso" class="n17">
                     <div class="n18">
-                        <a href="index.html" class="n19">&times;</a>
+                        <a href="#menu" class="n19">&times;</a>
                         <h3>Espresso</h3>
                         <div class="n20">
                             <h4>História</h4>
@@ -61,10 +85,11 @@
                 </div>
             </div>
 
+            <!-- CAPPUCCINO -->
             <div class="n8" id="item-cappuccino">
                 <a href="#modal-cappuccino" class="n9">
                     <div class="n10">
-                        <img src="img/cappuccino.jpg" alt="Cappuccino">
+                        <img src="img/cappucino.jpg" alt="Cappuccino">
                     </div>
                     <div class="n11">
                         <div class="n12">
@@ -76,9 +101,10 @@
                         <div class="n16">★★★★☆ 4.8</div>
                     </div>
                 </a>
+
                 <div id="modal-cappuccino" class="n17">
                     <div class="n18">
-                        <a href="index.html" class="n19">&times;</a>
+                        <a href="#menu" class="n19">&times;</a>
                         <h3>Cappuccino</h3>
                         <div class="n20">
                             <h4>História</h4>
@@ -90,6 +116,7 @@
                 </div>
             </div>
 
+            <!-- LATTE -->
             <div class="n8" id="item-latte">
                 <a href="#modal-latte" class="n9">
                     <div class="n10">
@@ -105,9 +132,10 @@
                         <div class="n16">★★★★☆ 4.7</div>
                     </div>
                 </a>
+
                 <div id="modal-latte" class="n17">
                     <div class="n18">
-                        <a href="index.html" class="n19">&times;</a>
+                        <a href="#menu" class="n19">&times;</a>
                         <h3>Caffè Latte</h3>
                         <div class="n20">
                             <h4>História</h4>
@@ -119,10 +147,11 @@
                 </div>
             </div>
 
+            <!-- PRENSA FRANCESA -->
             <div class="n8" id="item-prensa">
                 <a href="#modal-prensa" class="n9">
                     <div class="n10">
-                        <img src="img/prensa.jpg" alt="Prensa Francesa">
+                        <img src="img/prença ferencessa.jpg" alt="Prensa Francesa">
                     </div>
                     <div class="n11">
                         <div class="n12">
@@ -134,9 +163,10 @@
                         <div class="n16">★★★★★ 4.9</div>
                     </div>
                 </a>
+
                 <div id="modal-prensa" class="n17">
                     <div class="n18">
-                        <a href="index.html" class="n19">&times;</a>
+                        <a href="#menu" class="n19">&times;</a>
                         <h3>Prensa Francesa</h3>
                         <div class="n20">
                             <h4>História</h4>
@@ -148,6 +178,7 @@
                 </div>
             </div>
 
+            <!-- HARIO V60 -->
             <div class="n8" id="item-v60">
                 <a href="#modal-v60" class="n9">
                     <div class="n10">
@@ -163,9 +194,10 @@
                         <div class="n16">★★★★★ 5.0</div>
                     </div>
                 </a>
+
                 <div id="modal-v60" class="n17">
                     <div class="n18">
-                        <a href="index.html" class="n19">&times;</a>
+                        <a href="#menu" class="n19">&times;</a>
                         <h3>Hario V60</h3>
                         <div class="n20">
                             <h4>História</h4>
@@ -177,10 +209,11 @@
                 </div>
             </div>
 
+            <!-- MOKA ITALIANA -->
             <div class="n8" id="item-moka">
                 <a href="#modal-moka" class="n9">
                     <div class="n10">
-                        <img src="img/moka.jpg" alt="Moka">
+                        <img src="img/moka.jpg" alt="Moka Italiana">
                     </div>
                     <div class="n11">
                         <div class="n12">
@@ -192,9 +225,10 @@
                         <div class="n16">★★★★☆ 4.6</div>
                     </div>
                 </a>
+
                 <div id="modal-moka" class="n17">
                     <div class="n18">
-                        <a href="index.html" class="n19">&times;</a>
+                        <a href="#menu" class="n19">&times;</a>
                         <h3>Moka Italiana</h3>
                         <div class="n20">
                             <h4>História</h4>
@@ -205,45 +239,80 @@
                     </div>
                 </div>
             </div>
+
         </div>
 
+        <section id="torrefacao" class="torrefacao">
+            <img src="img/aaa.jpg" alt="Torrefação de Café">
+      </section>
+            <div id="modal-torrefacao" class="n17">
+                <div class="modal-torrefacao">
+                    <a href="#torrefacao" class="n19">&times;</a>
+                    <img src="img/aaa.jpg" alt="Torrefação de Café ampliada">
+                </div>
+            </div>
+        </section>
+
+        <!-- QUEM SOMOS -->
         <section id="quem-somos" class="n21">
             <h2>Quem Somos</h2>
             <p>No coração da "CITY CAFE" reside uma paixão inabalável pelo café. Somos um coletivo de entusiastas e especialistas dedicados a explorar e compartilhar a rica tapeçaria de sabores, histórias e métodos que envolvem essa bebida milenar. Acreditamos que cada xícara é uma jornada, e nosso propósito é guiar você por esse universo, desde a origem humilde do grão até a arte refinada de seu preparo. Nosso compromisso é com a pureza, a qualidade e a disseminação do conhecimento, para que cada gole seja uma experiência memorável.</p>
         </section>
 
+        <!-- CONTATOS -->
         <section id="contatos" class="n21">
             <h2>Contatos</h2>
+
             <div class="n22">
                 <div class="n23">
                     <p>Estamos sempre abertos a conversas, sugestões e, claro, a compartilhar uma boa xícara de café. Se você tem dúvidas, quer saber mais sobre nossos métodos ou simplesmente deseja trocar ideias, entre em contato conosco. Sua paixão pelo café é a nossa inspiração.</p>
                 </div>
+
                 <div class="n24">
                     <ul>
-                        <li><strong>Email:</strong> rickpen098@gmail.com</li>
-                        <li><strong>Telefone:</strong> +55 (41) 998260266</li>
-                        <li><strong>Endereço:</strong>R. Padre Ladislau Kula, 395 - Santo Inácio, Curitiba - PR, 82010-210</li>
-                        <li><strong>Horário:</strong> Segunda a Sexta, das 9h às 18h</li>
+                        <li>
+                            <strong>Email:</strong>
+                            CityCafe@gmail.com
+                        </li>
+                        <li>
+                            <strong>Telefone:</strong>
+                            +55 (41) 9313-1412
+                        </li>
+                        <li>
+                            <strong>Endereço:</strong>
+                            R. Padre Ladislau Kula, 395 - Santo Inácio, Curitiba - PR, 82010-210
+                        </li>
+                        <li>
+                            <strong>Horário:</strong>
+                            Segunda a Sexta, das 9h às 18h
+                        </li>
                     </ul>
                 </div>
             </div>
         </section>
+
     </main>
 
+    <!-- RODAPÉ -->
     <footer class="n25">
         <div class="n1 n26">
+
             <div class="n27">
                 <h2 class="n4">CITY CAFE</h2>
                 <p>Esse site tem intuito de divulgar um site para o curso de ADS.</p>
             </div>
+
             <div class="n28">
                 <nav class="n29">
                     <a href="#menu">Menu</a>
+                    <a href="#torrefacao">Torrefação</a>
                     <a href="#quem-somos">Quem Somos</a>
                     <a href="#contatos">Contatos</a>
                 </nav>
             </div>
+
         </div>
     </footer>
+
 </body>
 </html>
